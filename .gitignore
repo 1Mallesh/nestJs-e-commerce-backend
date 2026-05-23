@@ -19,9 +19,3 @@ coverage
 uploads
 *.log
 *.mp4
-
-node_modules
-dist
-.env
-*.tsbuildinfo
-*.mp4
